@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#171b20"/>
+      <stop offset="1" stop-color="#080a0d"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff9c42"/>
+      <stop offset="1" stop-color="#e74b20"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <path d="M88 245V104h141M795 104h141v141M936 779v141H795M229 920H88V779" fill="none" stroke="#ff762b" stroke-width="8"/>
+  <path d="M116 310H908M116 714H908" stroke="#343b40" stroke-width="3"/>
+  <path d="M116 310H358M666 714H908" stroke="url(#accent)" stroke-width="5"/>
+  <text x="512" y="274" text-anchor="middle" fill="#969a9b" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="600" letter-spacing="12">TACTICAL SYSTEMS</text>
+  <text x="512" y="520" text-anchor="middle" fill="#f2eee7" font-family="Arial Narrow, Helvetica Neue, Helvetica, sans-serif" font-size="178" font-weight="700" letter-spacing="7">EVA-UI</text>
+  <rect x="296" y="577" width="432" height="3" fill="#ff762b"/>
+  <text x="512" y="675" text-anchor="middle" fill="#ff8135" font-family="Arial, Helvetica, sans-serif" font-size="84" font-weight="600" letter-spacing="14">-MONITOR</text>
+  <text x="512" y="788" text-anchor="middle" fill="#70777a" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="500" letter-spacing="8">LOCAL NODE 01</text>
+</svg>
